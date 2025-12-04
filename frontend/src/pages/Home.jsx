@@ -193,41 +193,39 @@ const Home = () => {
       {/* About Section */}
       <section id="about" className="py-20 relative">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
-            <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-br from-emerald-600/20 to-amber-600/20 blur-3xl"></div>
-              <img 
-                src="https://images.unsplash.com/photo-1722228097356-bd0202d99367?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxvbGl2ZSUyMGdyb3ZlfGVufDB8fHx8MTc2NDg3ODgwOXww&ixlib=rb-4.1.0&q=85"
-                alt="Olive Grove"
-                className="relative rounded-lg shadow-2xl"
-              />
-            </div>
-            <div>
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-400">
                 Hakkımızda
               </h2>
               <p className="text-gray-400 mb-6 leading-relaxed text-lg">
-                2010 yılından bu yana, Ege'nin bereketli topraklarından gelen en kaliteli zeytinleri işliyor, geleneksel yöntemlerle modern teknolojiyi birleştiriyoruz.
+                2015 yılından bu yana Bursa ve çevre bölgelerde güvenilir zeytin alımı yapıyoruz. Zeytinlerinizi yerinde değerlendiriyor, adil fiyatla ve nakit ödemeyle alıyoruz.
               </p>
-              <p className="text-gray-400 mb-6 leading-relaxed">
-                26-42 kalibre aralığında özenle seçtiğimiz Gemlik zeytinlerimiz ve patentli özel formülümüzle ürettiğimiz natürel sızma zeytin yağımız, yüzlerce ailenin ve işletmenin tercihi.
+              <p className="text-gray-400 mb-8 leading-relaxed">
+                26-42 kalibre aralığında Gemlik baskı zeytinlerinizi toplu olarak satın alıyoruz. Yerinde kalite kontrolü, tartım ve nakliye organizasyonu ile üreticinin yanındayız.
               </p>
-              <div className="grid grid-cols-2 gap-6 mb-8">
-                <div className="bg-gradient-to-br from-amber-900/20 to-emerald-900/20 p-6 rounded-lg border border-amber-900/30">
-                  <div className="text-3xl font-bold text-amber-400 mb-2">{companyInfo.since}</div>
-                  <div className="text-gray-400">Kuruluş Yılı</div>
-                </div>
-                <div className="bg-gradient-to-br from-amber-900/20 to-emerald-900/20 p-6 rounded-lg border border-amber-900/30">
-                  <div className="text-3xl font-bold text-amber-400 mb-2">%100</div>
-                  <div className="text-gray-400">Doğal & Katkısız</div>
-                </div>
+            </div>
+            <div className="grid md:grid-cols-3 gap-6 mb-12">
+              <div className="bg-gradient-to-br from-amber-900/20 to-emerald-900/20 p-6 rounded-lg border border-amber-900/30 text-center">
+                <div className="text-4xl font-bold text-amber-400 mb-2">{companyInfo.since}</div>
+                <div className="text-gray-400">Kuruluş Yılı</div>
               </div>
+              <div className="bg-gradient-to-br from-amber-900/20 to-emerald-900/20 p-6 rounded-lg border border-amber-900/30 text-center">
+                <div className="text-4xl font-bold text-amber-400 mb-2">26-42</div>
+                <div className="text-gray-400">Kalibre Aralığı</div>
+              </div>
+              <div className="bg-gradient-to-br from-amber-900/20 to-emerald-900/20 p-6 rounded-lg border border-amber-900/30 text-center">
+                <div className="text-4xl font-bold text-amber-400 mb-2">Bursa</div>
+                <div className="text-gray-400">Hizmet Bölgesi</div>
+              </div>
+            </div>
+            <div className="text-center">
               <Button 
                 onClick={() => setIsQuoteFormOpen(true)}
                 size="lg"
-                className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold"
+                className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold px-12 py-6 text-lg"
               >
-                Bizimle Çalışın
+                Zeytinlerinizi Değerlendirelim
               </Button>
             </div>
           </div>
