@@ -40,7 +40,7 @@ const Home = () => {
             />
           </div>
           <nav className="hidden md:flex items-center gap-6">
-            <a href="#products" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">Ürünler</a>
+            <a href="#products" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">Alım Detayları</a>
             <a href="#about" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">Hakkımızda</a>
             <a href="#contact" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">İletişim</a>
             <Button 
