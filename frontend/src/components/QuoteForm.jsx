@@ -104,13 +104,15 @@ const QuoteForm = ({ isOpen, onClose }) => {
           </div>
 
           <div className="space-y-2">
-            <Label htmlFor="product" className="text-amber-100">Zeytin Türü *</Label>
+            <Label htmlFor="product" className="text-amber-100">Ürün *</Label>
             <Select value={formData.product} onValueChange={(value) => handleChange('product', value)} required>
               <SelectTrigger className="bg-gray-950 border-amber-900/30 text-white focus:border-amber-700">
-                <SelectValue placeholder="Zeytin türünü seçin" />
+                <SelectValue placeholder="Ürün seçin" />
               </SelectTrigger>
               <SelectContent className="bg-gray-950 border-amber-900/30 text-white">
-                <SelectItem value="gemlik">Gemlik Baskı Zeytin (26-42)</SelectItem>
+                <SelectItem value="gemlik">Gemlik Baskı Zeytin (26-42 Kalibre)</SelectItem>
+                <SelectItem value="oil">Natürel Sızma Zeytin Yağı (Olivano Patentli)</SelectItem>
+                <SelectItem value="both">Her İkisi</SelectItem>
               </SelectContent>
             </Select>
           </div>
