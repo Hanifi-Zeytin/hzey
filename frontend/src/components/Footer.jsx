@@ -18,7 +18,7 @@ const Footer = () => {
               />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Ege'nin bereketli topraklarından, sofranıza kalite ve lezzet getiriyoruz.
+              Bursa ve çevre bölgelerde güvenilir zeytin alımı. Zeytininizi değerinde alıyoruz.
             </p>
           </div>
 
