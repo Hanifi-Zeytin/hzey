@@ -1,62 +1,45 @@
-// Mock data for Olivano olive products website
+// Mock data for Olivano olive purchasing website
 
-export const products = [
+export const purchaseTypes = [
   {
     id: 1,
     name: "Gemlik Baskı Zeytin",
     subtitle: "Salamura Sofralık",
-    description: "Ege'nin bereketli topraklarından özenle seçilmiş, geleneksel yöntemlerle işlenmiş Gemlik zeytinlerimiz, sofranıza lezzet ve kalite getiriyor.",
+    description: "26-42 kalibre aralığında Gemlik zeytinlerinizi toplu olarak alıyoruz. Yerinde tartım, nakit ödeme.",
     caliber: "26-42",
-    weight: "500g / 1kg / 5kg",
     features: [
-      "26-42 kalibre aralığı",
-      "Geleneksel salamura yöntemi",
-      "Katkısız ve doğal",
-      "Taze ve dolgun taneler"
-    ],
-    image: "https://images.unsplash.com/photo-1596099477998-880bc06e09f9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxibGFjayUyMG9saXZlc3xlbnwwfHx8fDE3NjQ4Nzg4MDN8MA&ixlib=rb-4.1.0&q=85"
-  },
-  {
-    id: 2,
-    name: "Natürel Sızma Zeytin Yağı",
-    subtitle: "Soğuk Sıkım",
-    description: "Erken hasat zeytinlerden soğuk sıkım yöntemiyle üretilen, asitliği 0.8'in altında, patentli özel formülümüzle hazırlanan premium zeytin yağımız.",
-    acidity: "< 0.8",
-    method: "Soğuk Sıkım",
-    features: [
-      "Erken hasat zeytinlerden",
-      "Soğuk sıkım yöntemi",
-      "Düşük asitlik < 0.8",
-      "Olivano patentli formül",
-      "Antioksidan açısından zengin"
-    ],
-    image: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxvbGl2ZSUyMG9pbCUyMGJvdHRsZXxlbnwwfHx8fDE3NjQ4Nzg3OTh8MA&ixlib=rb-4.1.0&q=85"
+      "Kalibre: 26-42 aralığı",
+      "Yerinde kalite kontrolü",
+      "Aynı gün nakit/EFT ödeme",
+      "Nakliye organizasyonu",
+      "Tonajlı alım avantajı"
+    ]
   }
 ];
 
 export const features = [
   {
     id: 1,
-    title: "Premium Kalite",
-    description: "26-42 kalibre aralığında özenle seçilmiş zeytinler ve düşük asitlikli yağ",
+    title: "Hızlı Ödeme",
+    description: "Yerinde tartım sonrası aynı gün nakit veya EFT ile ödeme",
     icon: "award"
   },
   {
     id: 2,
-    title: "Geleneksel Yöntemler",
-    description: "Yüzyıllık Ege geleneğiyle modern teknoloji bir arada",
+    title: "Yerinde Alım",
+    description: "Bahçenizden yerinde kalite kontrolü ve tartım yapıyoruz",
     icon: "leaf"
   },
   {
     id: 3,
-    title: "Olivano Patenti",
-    description: "Özel formülümüz ve üretim yöntemimizle patentli ürünler",
+    title: "Nakliye Desteği",
+    description: "Nakliye organizasyonunu biz üstleniyoruz",
     icon: "shield-check"
   },
   {
     id: 4,
-    title: "Doğal & Katkısız",
-    description: "100% doğal, katkı maddesi ve koruyucu içermez",
+    title: "Adil Fiyat",
+    description: "Piyasa koşullarına uygun en iyi fiyat garantisi",
     icon: "sprout"
   }
 ];
