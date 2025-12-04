@@ -58,10 +58,10 @@ const QuoteForm = ({ isOpen, onClose }) => {
       <DialogContent className="bg-gradient-to-br from-gray-900 to-black border-amber-900/30 text-white max-w-md">
         <DialogHeader>
           <DialogTitle className="text-2xl text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-400">
-            Teklif Talep Formu
+            Zeytin Satış Teklif Formu
           </DialogTitle>
           <DialogDescription className="text-gray-400">
-            Bilgilerinizi paylaşın, size özel teklif hazırlayalım.
+            Zeytinleriniz için ön teklif almak üzere bilgilerinizi paylaşın.
           </DialogDescription>
         </DialogHeader>
         
