@@ -68,7 +68,7 @@ export const contactInfo = {
 
 export const companyInfo = {
   name: "Olivano",
-  tagline: "Zeytininizi Değerinde Alıyoruz",
-  description: "Gemlik baskı zeytinlerinizi (26-42 kalibre) toplu olarak satın alıyoruz. Yerinde kalite kontrolü, nakit ödeme ve nakliye organizasyonu ile hizmetinizdeyiz. Bursa ve çevre bölgelerde güvenilir zeytin alım merkezi.",
+  tagline: "Ege'nin Lezzeti, Sofranızda Kalite",
+  description: "Bursa'dan Ege'nin bereketli topraklarına, geleneksel yöntemlerle modern teknolojiyi birleştirerek en kaliteli zeytinleri ve patentli formülümüzle ürettiğimiz zeytin yağını sofranıza taşıyoruz. 26-42 kalibre Gemlik baskı zeytinlerimiz ve Olivano patentli natürel sızma zeytin yağımız ile lüks ve kaliteyi bir arada sunuyoruz.",
   since: "2015"
 };
