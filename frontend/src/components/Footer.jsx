@@ -18,7 +18,7 @@ const Footer = () => {
               />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Bursa ve çevre bölgelerde güvenilir zeytin alımı. Zeytininizi değerinde alıyoruz.
+              Bursa'dan Ege'nin en kaliteli zeytinleri ve patentli formülümüzle ürettiğimiz zeytin yağı.
             </p>
           </div>
 
