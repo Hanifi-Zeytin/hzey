@@ -55,7 +55,7 @@ const Footer = () => {
             © {currentYear} {companyInfo.name}. Tüm hakları saklıdır.
           </p>
           <p className="text-xs">
-            {companyInfo.since} yılından beri premium zeytin ve zeytin yağı - Bursa
+            {companyInfo.since} yılından beri güvenilir toptan zeytin alımı - Bursa
           </p>
         </div>
       </div>
