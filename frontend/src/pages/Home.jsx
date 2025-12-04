@@ -228,35 +228,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="py-20 relative">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-400">
-              Müşterilerimiz Ne Diyor?
-            </h2>
-          </div>
-          <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
-            {testimonials.map(testimonial => (
-              <Card key={testimonial.id} className="bg-gradient-to-br from-gray-900 to-black border-amber-900/30">
-                <CardHeader>
-                  <div className="flex gap-1 mb-3">
-                    {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-amber-500 text-amber-500" />
-                    ))}
-                  </div>
-                  <CardTitle className="text-lg text-amber-100">{testimonial.name}</CardTitle>
-                  <CardDescription className="text-amber-400/70">{testimonial.role}</CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-gray-400 italic">"{testimonial.comment}"</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Contact Section */}
       <section id="contact" className="py-20 relative">
         <div className="container mx-auto px-4">
