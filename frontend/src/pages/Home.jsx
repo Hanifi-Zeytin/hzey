@@ -66,7 +66,7 @@ const Home = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-amber-900/30 text-amber-400 border-amber-700 hover:bg-amber-900/40 px-4 py-1.5">
-              Toplu Zeytin Alımı - Bursa
+              Premium Zeytin & Zeytin Yağı - Bursa
             </Badge>
             <h1 className="text-6xl md:text-7xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200">
               {companyInfo.name}
@@ -83,7 +83,7 @@ const Home = () => {
                 size="lg"
                 className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg px-10 py-6 shadow-lg shadow-amber-900/40"
               >
-                Ön Teklif Al
+                Sipariş Ver
               </Button>
               <Button 
                 onClick={handleWhatsApp}
@@ -91,7 +91,7 @@ const Home = () => {
                 variant="outline"
                 className="border-2 border-amber-700 text-amber-400 hover:bg-amber-900/20 px-10 py-6"
               >
-                WhatsApp ile İletişim
+                WhatsApp
               </Button>
               <Button 
                 onClick={handleCall}
@@ -99,7 +99,7 @@ const Home = () => {
                 variant="outline"
                 className="border-2 border-emerald-700 text-emerald-400 hover:bg-emerald-900/20 px-10 py-6"
               >
-                Hemen Ara
+                0530 860 23 04
               </Button>
             </div>
           </div>
