@@ -54,7 +54,7 @@ const Home = () => {
       </header>
 
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 overflow-hidden">
+      <section className="relative pt-36 pb-24 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-black via-emerald-950/20 to-black"></div>
         <div className="absolute inset-0 opacity-20">
           <div className="absolute inset-0" style={{
@@ -64,25 +64,25 @@ const Home = () => {
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
-              <Badge className="mb-4 bg-amber-900/30 text-amber-400 border-amber-700 hover:bg-amber-900/40">
+              <Badge className="mb-6 bg-amber-900/30 text-amber-400 border-amber-700 hover:bg-amber-900/40 px-4 py-1.5">
                 Ege'nin Lezzeti
               </Badge>
-              <h1 className="text-5xl md:text-6xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200">
+              <h1 className="text-6xl md:text-7xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200">
                 {companyInfo.name}
               </h1>
-              <p className="text-xl text-amber-100/80 mb-4">
+              <p className="text-2xl text-amber-100/90 mb-4 font-light">
                 {companyInfo.tagline}
               </p>
-              <p className="text-lg text-gray-400 mb-8 leading-relaxed">
+              <p className="text-lg text-gray-400 mb-10 leading-relaxed">
                 {companyInfo.description}
               </p>
               <div className="flex flex-wrap gap-4">
                 <Button 
                   onClick={() => setIsQuoteFormOpen(true)}
                   size="lg"
-                  className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg px-8"
+                  className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg px-10 py-6 shadow-lg shadow-amber-900/40"
                 >
                   Teklif İste
                 </Button>
@@ -90,7 +90,7 @@ const Home = () => {
                   onClick={handleWhatsApp}
                   size="lg"
                   variant="outline"
-                  className="border-amber-700 text-amber-400 hover:bg-amber-900/20"
+                  className="border-2 border-amber-700 text-amber-400 hover:bg-amber-900/20 px-10 py-6"
                 >
                   WhatsApp'tan Yaz
                 </Button>
