@@ -30,22 +30,22 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-amber-900/30">
-        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-md border-b border-amber-900/30">
+        <div className="container mx-auto px-4 py-3 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img 
               src="https://customer-assets.emergentagent.com/job_fb7ca77f-15aa-4810-83e6-7c5d42cc2af7/artifacts/78wzd61k_WhatsApp%20Image%202025-10-06%20at%2022.26.04.jpeg" 
               alt="Olivano Logo" 
-              className="h-12 w-auto"
+              className="h-16 w-auto"
             />
           </div>
           <nav className="hidden md:flex items-center gap-6">
-            <a href="#products" className="text-amber-100 hover:text-amber-400 transition-colors">Ürünler</a>
-            <a href="#about" className="text-amber-100 hover:text-amber-400 transition-colors">Hakkımızda</a>
-            <a href="#contact" className="text-amber-100 hover:text-amber-400 transition-colors">İletişim</a>
+            <a href="#products" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">Ürünler</a>
+            <a href="#about" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">Hakkımızda</a>
+            <a href="#contact" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">İletişim</a>
             <Button 
               onClick={() => setIsQuoteFormOpen(true)}
-              className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold"
+              className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold shadow-lg shadow-amber-900/30"
             >
               Teklif Al
             </Button>
