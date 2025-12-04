@@ -1,18 +1,32 @@
-// Mock data for Olivano olive purchasing website
+// Mock data for Olivano premium olive products
 
-export const purchaseTypes = [
+export const products = [
   {
     id: 1,
     name: "Gemlik Baskı Zeytin",
     subtitle: "Salamura Sofralık",
-    description: "26-42 kalibre aralığında Gemlik zeytinlerinizi toplu olarak alıyoruz. Yerinde tartım, nakit ödeme.",
+    description: "Ege'nin bereketli topraklarından özenle seçilmiş, 26-42 kalibre aralığında premium Gemlik zeytinlerimiz. Geleneksel yöntemlerle işlenmiş, sofralık salamura.",
     caliber: "26-42",
     features: [
       "Kalibre: 26-42 aralığı",
-      "Yerinde kalite kontrolü",
-      "Aynı gün nakit/EFT ödeme",
-      "Nakliye organizasyonu",
-      "Tonajlı alım avantajı"
+      "Geleneksel salamura yöntemi",
+      "Özenle seçilmiş taneler",
+      "Doğal ve katkısız",
+      "Premium kalite"
+    ]
+  },
+  {
+    id: 2,
+    name: "Natürel Sızma Zeytin Yağı",
+    subtitle: "Olivano Patentli Formül",
+    description: "Erken hasat zeytinlerden soğuk sıkım yöntemiyle üretilen, Olivano markasının patentli özel formülü ile hazırlanan premium zeytin yağımız.",
+    patent: true,
+    features: [
+      "Olivano patentli formül",
+      "Erken hasat zeytinlerden",
+      "Soğuk sıkım yöntemi",
+      "Düşük asitlik",
+      "Antioksidan açısından zengin"
     ]
   }
 ];
