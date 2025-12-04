@@ -130,43 +130,43 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Products */}
+      {/* Purchase Types */}
       <section id="products" className="py-20 relative">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-400">
-              Premium Ürünlerimiz
+              Hangi Zeytinleri Alıyoruz?
             </h2>
             <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-              26-42 kalibre Gemlik zeytinleri ve Olivano patentli natürel sızma zeytin yağı
+              Gemlik baskı (salamura sofralık) ve yağlık zeytinlerinizi toplu olarak alıyoruz
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            {products.map(product => (
-              <Card key={product.id} className="bg-gradient-to-br from-gray-900 to-black border-amber-900/30 hover:border-amber-700/50 transition-all duration-300 hover:shadow-xl hover:shadow-amber-900/20">
+            {purchaseTypes.map(purchaseType => (
+              <Card key={purchaseType.id} className="bg-gradient-to-br from-gray-900 to-black border-amber-900/30 hover:border-amber-700/50 transition-all duration-300 hover:shadow-xl hover:shadow-amber-900/20">
                 <CardHeader>
                   <div className="flex items-start justify-between">
                     <div>
-                      <CardTitle className="text-2xl text-amber-100 mb-2">{product.name}</CardTitle>
-                      <CardDescription className="text-amber-400/70 text-base">{product.subtitle}</CardDescription>
+                      <CardTitle className="text-2xl text-amber-100 mb-2">{purchaseType.name}</CardTitle>
+                      <CardDescription className="text-amber-400/70 text-base">{purchaseType.subtitle}</CardDescription>
                     </div>
-                    {product.caliber && (
+                    {purchaseType.caliber && (
                       <Badge className="bg-emerald-900/40 text-emerald-400 border-emerald-700">
-                        Kalibre {product.caliber}
+                        Kalibre {purchaseType.caliber}
                       </Badge>
                     )}
-                    {product.patent && (
+                    {purchaseType.patent && (
                       <Badge className="bg-amber-900/40 text-amber-400 border-amber-700">
-                        Patentli
+                        Patentli Üretim
                       </Badge>
                     )}
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-400 mb-6 leading-relaxed">{product.description}</p>
+                  <p className="text-gray-400 mb-6 leading-relaxed">{purchaseType.description}</p>
                   <div className="space-y-2 mb-6">
-                    {product.features.map((feature, idx) => (
+                    {purchaseType.features.map((feature, idx) => (
                       <div key={idx} className="flex items-center gap-2 text-sm text-gray-300">
                         <div className="w-1.5 h-1.5 rounded-full bg-amber-500"></div>
                         {feature}
@@ -177,7 +177,7 @@ const Home = () => {
                     onClick={() => setIsQuoteFormOpen(true)}
                     className="w-full bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold"
                   >
-                    Sipariş Ver
+                    Zeytinlerimi Değerlendir
                   </Button>
                 </CardContent>
               </Card>
