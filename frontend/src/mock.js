@@ -34,26 +34,26 @@ export const purchaseTypes = [
 export const features = [
   {
     id: 1,
-    title: "Premium Kalite",
-    description: "26-42 kalibre aralığında özenle seçilmiş zeytinler ve premium yağ",
+    title: "Hızlı Ödeme",
+    description: "Yerinde tartım sonrası aynı gün nakit veya EFT ödeme",
     icon: "award"
   },
   {
     id: 2,
-    title: "Geleneksel Üretim",
-    description: "Yüzyıllık Ege geleneğiyle modern teknoloji bir arada",
+    title: "Yerinde Tartım",
+    description: "Bahçenizde veya tesisinizdeki zeytinlerinizi yerinde değerlendiriyoruz",
     icon: "leaf"
   },
   {
     id: 3,
-    title: "Olivano Patenti",
-    description: "Özel patentli formülümüzle üretilmiş zeytin yağı",
+    title: "Olivano Markası",
+    description: "Patentli formülümüzle zeytin yağı üretimi için kaliteli alım",
     icon: "shield-check"
   },
   {
     id: 4,
-    title: "Doğal & Katkısız",
-    description: "100% doğal, katkı maddesi ve koruyucu içermez",
+    title: "Adil Fiyat",
+    description: "Piyasa koşullarına uygun en iyi fiyat teklifi",
     icon: "sprout"
   }
 ];
