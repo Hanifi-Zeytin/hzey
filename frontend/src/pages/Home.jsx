@@ -64,45 +64,43 @@ const Home = () => {
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="grid md:grid-cols-2 gap-16 items-center">
-            <div>
-              <Badge className="mb-6 bg-amber-900/30 text-amber-400 border-amber-700 hover:bg-amber-900/40 px-4 py-1.5">
-                Ege'nin Lezzeti
-              </Badge>
-              <h1 className="text-6xl md:text-7xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200">
-                {companyInfo.name}
-              </h1>
-              <p className="text-2xl text-amber-100/90 mb-4 font-light">
-                {companyInfo.tagline}
-              </p>
-              <p className="text-lg text-gray-400 mb-10 leading-relaxed">
-                {companyInfo.description}
-              </p>
-              <div className="flex flex-wrap gap-4">
-                <Button 
-                  onClick={() => setIsQuoteFormOpen(true)}
-                  size="lg"
-                  className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg px-10 py-6 shadow-lg shadow-amber-900/40"
-                >
-                  Teklif İste
-                </Button>
-                <Button 
-                  onClick={handleWhatsApp}
-                  size="lg"
-                  variant="outline"
-                  className="border-2 border-amber-700 text-amber-400 hover:bg-amber-900/20 px-10 py-6"
-                >
-                  WhatsApp'tan Yaz
-                </Button>
-              </div>
-            </div>
-            <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-tr from-amber-600/20 to-emerald-600/20 blur-3xl"></div>
-              <img 
-                src="https://images.unsplash.com/photo-1552592074-ea7a91b851b3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxvbGl2ZSUyMG9pbCUyMGJvdHRsZXxlbnwwfHx8fDE3NjQ4Nzg3OTh8MA&ixlib=rb-4.1.0&q=85"
-                alt="Premium Olive Oil"
-                className="relative rounded-lg shadow-2xl"
-              />
+          <div className="max-w-4xl mx-auto text-center">
+            <Badge className="mb-6 bg-amber-900/30 text-amber-400 border-amber-700 hover:bg-amber-900/40 px-4 py-1.5">
+              Toplu Zeytin Alımı - Bursa
+            </Badge>
+            <h1 className="text-6xl md:text-7xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200">
+              {companyInfo.name}
+            </h1>
+            <p className="text-2xl text-amber-100/90 mb-6 font-light">
+              {companyInfo.tagline}
+            </p>
+            <p className="text-xl text-gray-400 mb-10 leading-relaxed max-w-3xl mx-auto">
+              {companyInfo.description}
+            </p>
+            <div className="flex flex-wrap gap-4 justify-center">
+              <Button 
+                onClick={() => setIsQuoteFormOpen(true)}
+                size="lg"
+                className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg px-10 py-6 shadow-lg shadow-amber-900/40"
+              >
+                Ön Teklif Al
+              </Button>
+              <Button 
+                onClick={handleWhatsApp}
+                size="lg"
+                variant="outline"
+                className="border-2 border-amber-700 text-amber-400 hover:bg-amber-900/20 px-10 py-6"
+              >
+                WhatsApp ile İletişim
+              </Button>
+              <Button 
+                onClick={handleCall}
+                size="lg"
+                variant="outline"
+                className="border-2 border-emerald-700 text-emerald-400 hover:bg-emerald-900/20 px-10 py-6"
+              >
+                Hemen Ara
+              </Button>
             </div>
           </div>
         </div>
