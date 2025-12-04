@@ -130,57 +130,59 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Products */}
+      {/* Purchase Info */}
       <section id="products" className="py-20 relative">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-400">
-              Premium Ürünlerimiz
+              Alım Detayları
             </h2>
             <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-              26-42 kalibre aralığında özenle seçilmiş Gemlik zeytinleri ve patentli formülümüzle üretilen zeytin yağı
+              26-42 kalibre aralığında Gemlik baskı zeytinlerinizi toplu olarak alıyoruz
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            {products.map(product => (
-              <Card key={product.id} className="bg-gradient-to-br from-gray-900 to-black border-amber-900/30 overflow-hidden hover:border-amber-700/50 transition-all duration-300 hover:shadow-xl hover:shadow-amber-900/20">
-                <div className="aspect-video overflow-hidden">
-                  <img 
-                    src={product.image} 
-                    alt={product.name}
-                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
+          <div className="max-w-3xl mx-auto">
+            {purchaseTypes.map(purchaseType => (
+              <Card key={purchaseType.id} className="bg-gradient-to-br from-gray-900 to-black border-amber-900/30 hover:border-amber-700/50 transition-all duration-300 hover:shadow-xl hover:shadow-amber-900/20">
                 <CardHeader>
                   <div className="flex items-start justify-between">
                     <div>
-                      <CardTitle className="text-2xl text-amber-100 mb-1">{product.name}</CardTitle>
-                      <CardDescription className="text-amber-400/70 text-base">{product.subtitle}</CardDescription>
+                      <CardTitle className="text-3xl text-amber-100 mb-2">{purchaseType.name}</CardTitle>
+                      <CardDescription className="text-amber-400/70 text-lg">{purchaseType.subtitle}</CardDescription>
                     </div>
-                    {product.caliber && (
-                      <Badge className="bg-emerald-900/40 text-emerald-400 border-emerald-700">
-                        Kalibre {product.caliber}
+                    {purchaseType.caliber && (
+                      <Badge className="bg-emerald-900/40 text-emerald-400 border-emerald-700 text-base px-4 py-1">
+                        Kalibre {purchaseType.caliber}
                       </Badge>
                     )}
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-400 mb-6 leading-relaxed">{product.description}</p>
-                  <div className="space-y-2 mb-6">
-                    {product.features.map((feature, idx) => (
-                      <div key={idx} className="flex items-center gap-2 text-sm text-gray-300">
-                        <div className="w-1.5 h-1.5 rounded-full bg-amber-500"></div>
+                  <p className="text-gray-400 mb-8 leading-relaxed text-lg">{purchaseType.description}</p>
+                  <div className="space-y-3 mb-8">
+                    {purchaseType.features.map((feature, idx) => (
+                      <div key={idx} className="flex items-center gap-3 text-base text-gray-300">
+                        <div className="w-2 h-2 rounded-full bg-amber-500"></div>
                         {feature}
                       </div>
                     ))}
                   </div>
-                  <Button 
-                    onClick={() => setIsQuoteFormOpen(true)}
-                    className="w-full bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold"
-                  >
-                    Teklif İste
-                  </Button>
+                  <div className="flex gap-3">
+                    <Button 
+                      onClick={() => setIsQuoteFormOpen(true)}
+                      className="flex-1 bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg py-6"
+                    >
+                      Ön Teklif Al
+                    </Button>
+                    <Button 
+                      onClick={handleWhatsApp}
+                      variant="outline"
+                      className="flex-1 border-2 border-amber-700 text-amber-400 hover:bg-amber-900/20 text-lg py-6"
+                    >
+                      WhatsApp
+                    </Button>
+                  </div>
                 </CardContent>
               </Card>
             ))}
