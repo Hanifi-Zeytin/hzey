@@ -40,14 +40,14 @@ const Home = () => {
             />
           </div>
           <nav className="hidden md:flex items-center gap-6">
-            <a href="#products" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">Alım Detayları</a>
+            <a href="#products" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">Ürünler</a>
             <a href="#about" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">Hakkımızda</a>
             <a href="#contact" className="text-amber-100 hover:text-amber-400 transition-colors text-sm font-medium">İletişim</a>
             <Button 
               onClick={() => setIsQuoteFormOpen(true)}
               className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold shadow-lg shadow-amber-900/30"
             >
-              Teklif Al
+              Sipariş Ver
             </Button>
           </nav>
         </div>
