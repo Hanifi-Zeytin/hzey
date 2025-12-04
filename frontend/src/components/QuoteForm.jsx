@@ -36,7 +36,7 @@ const QuoteForm = ({ isOpen, onClose }) => {
 
     // Send to WhatsApp
     const message = encodeURIComponent(
-      `Teklif Talebi:\n\nAd Soyad: ${formData.name}\nTelefon: ${formData.phone}\nE-posta: ${formData.email}\nÜrün: ${formData.product}\nMiktar: ${formData.quantity}\nMesaj: ${formData.message}`
+      `Zeytin Satış Teklifi:\n\nAd Soyad: ${formData.name}\nTelefon: ${formData.phone}\nE-posta: ${formData.email}\nZeytin Türü: ${formData.product}\nMiktar: ${formData.quantity} kg\nMesaj: ${formData.message}`
     );
     window.open(`https://wa.me/905308602304?text=${message}`, '_blank');
 
