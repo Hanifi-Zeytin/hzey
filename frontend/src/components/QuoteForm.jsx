@@ -116,13 +116,14 @@ const QuoteForm = ({ isOpen, onClose }) => {
           </div>
 
           <div className="space-y-2">
-            <Label htmlFor="quantity" className="text-amber-100">Tahmini Miktar</Label>
+            <Label htmlFor="quantity" className="text-amber-100">Tahmini Miktar (kg)</Label>
             <Input
               id="quantity"
+              type="number"
               value={formData.quantity}
               onChange={(e) => handleChange('quantity', e.target.value)}
               className="bg-gray-950 border-amber-900/30 text-white focus:border-amber-700"
-              placeholder="Örn: 10 kg, 5 litre"
+              placeholder="Örn: 500, 1000, 5000"
             />
           </div>
 
