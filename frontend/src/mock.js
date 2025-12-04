@@ -58,30 +58,6 @@ export const features = [
   }
 ];
 
-export const testimonials = [
-  {
-    id: 1,
-    name: "Ayşe Yılmaz",
-    role: "Restoran Sahibi",
-    comment: "Olivano'nun zeytin yağını restoranımızda kullanmaya başladığımızdan beri müşterilerimizden harika geri dönüşler alıyoruz. Kalitesi gerçekten üstün.",
-    rating: 5
-  },
-  {
-    id: 2,
-    name: "Mehmet Kaya",
-    role: "Gurme Mutfak",
-    comment: "Gemlik zeytinlerinin tadı ve kalitesi muhteşem. Ailemiz artık başka marka kullanmıyor.",
-    rating: 5
-  },
-  {
-    id: 3,
-    name: "Zeynep Demir",
-    role: "Gıda Mühendisi",
-    comment: "Düşük asitlik değeri ve soğuk sıkım yöntemi, Olivano'yu sektörde öne çıkarıyor. Profesyonel olarak tavsiye ediyorum.",
-    rating: 5
-  }
-];
-
 export const contactInfo = {
   phone: "0530 860 23 04",
   whatsapp: "0530 860 23 04",
