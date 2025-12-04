@@ -30,8 +30,8 @@ const QuoteForm = ({ isOpen, onClose }) => {
     
     // Show success message
     toast({
-      title: "Teklif talebiniz alındı!",
-      description: "En kısa sürede size dönüş yapacağız.",
+      title: "Talebiniz alındı!",
+      description: "Zeytinleriniz için en kısa sürede fiyat teklifi sunacağız.",
     });
 
     // Send to WhatsApp
