@@ -66,7 +66,7 @@ const Home = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-amber-900/30 text-amber-400 border-amber-700 hover:bg-amber-900/40 px-4 py-1.5">
-              Premium Zeytin & Zeytin Yağı - Bursa
+              Toptan Zeytin Alımı • Yerinde Tartım • Hızlı Ödeme
             </Badge>
             <h1 className="text-6xl md:text-7xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200">
               {companyInfo.name}
@@ -83,7 +83,7 @@ const Home = () => {
                 size="lg"
                 className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg px-10 py-6 shadow-lg shadow-amber-900/40"
               >
-                Sipariş Ver
+                Zeytinlerimi Değerlendir
               </Button>
               <Button 
                 onClick={handleWhatsApp}
