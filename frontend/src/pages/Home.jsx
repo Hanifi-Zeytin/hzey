@@ -346,18 +346,28 @@ const Home = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-4xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-400">
-              Kaliteyi Deneyimleyin
+              Zeytinlerinizi Değerlendirin
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              Olivano'nun lezzetini ve kalitesini keşfedin. Size özel teklif hazırlamak için hemen iletişime geçin.
+              Gemlik baskı zeytinleriniz için en iyi fiyat teklifini almak ve yerinde değerlendirme için hemen bizimle iletişime geçin.
             </p>
-            <Button 
-              onClick={() => setIsQuoteFormOpen(true)}
-              size="lg"
-              className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg px-12"
-            >
-              Ücretsiz Teklif Alın
-            </Button>
+            <div className="flex gap-4 justify-center flex-wrap">
+              <Button 
+                onClick={() => setIsQuoteFormOpen(true)}
+                size="lg"
+                className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg px-12"
+              >
+                Ön Teklif Alın
+              </Button>
+              <Button 
+                onClick={handleCall}
+                size="lg"
+                variant="outline"
+                className="border-2 border-emerald-700 text-emerald-400 hover:bg-emerald-900/20 text-lg px-12"
+              >
+                0530 860 23 04
+              </Button>
+            </div>
           </div>
         </div>
       </section>
