@@ -4,7 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../co
 import { Badge } from '../components/ui/badge';
 import { Separator } from '../components/ui/separator';
 import { Award, Leaf, ShieldCheck, Sprout, Star, Phone, Mail, MapPin, Clock } from 'lucide-react';
-import { products, features, testimonials, contactInfo, companyInfo } from '../mock';
+import { purchaseTypes, features, testimonials, contactInfo, companyInfo } from '../mock';
 import QuoteForm from '../components/QuoteForm';
 import Footer from '../components/Footer';
 
