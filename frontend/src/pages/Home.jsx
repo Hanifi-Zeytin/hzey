@@ -195,10 +195,10 @@ const Home = () => {
                 Hakkımızda
               </h2>
               <p className="text-gray-400 mb-6 leading-relaxed text-lg">
-                2015 yılından bu yana Bursa'dan Ege'nin en kaliteli zeytinlerini ve patentli formülümüzle ürettiğimiz zeytin yağını sizlere sunuyoruz. Geleneksel yöntemlerle modern teknolojiyi birleştirerek lüks ve kaliteyi bir arada sunuyoruz.
+                2015 yılından bu yana Bursa ve çevre bölgelerde toptan zeytin alımı yapıyoruz. Üreticinin yanında, güvenilir ve hızlı çözümler sunuyoruz.
               </p>
               <p className="text-gray-400 mb-8 leading-relaxed">
-                26-42 kalibre aralığında özenle seçilmiş Gemlik baskı zeytinlerimiz ve Olivano markasının patentli natürel sızma zeytin yağımız ile sofranıza premium lezzet getiriyoruz.
+                26-42 kalibre aralığında Gemlik baskı zeytinlerinizi (salamura sofralık) ve Olivano markamızın patentli natürel sızma zeytin yağı üretimi için yağlık zeytinlerinizi yerinde değerlendiriyor, aynı gün ödeme yapıyoruz.
               </p>
             </div>
             <div className="grid md:grid-cols-3 gap-6 mb-12">
@@ -211,8 +211,8 @@ const Home = () => {
                 <div className="text-gray-400">Kalibre Aralığı</div>
               </div>
               <div className="bg-gradient-to-br from-amber-900/20 to-emerald-900/20 p-6 rounded-lg border border-amber-900/30 text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">Patentli</div>
-                <div className="text-gray-400">Olivano Formülü</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">Aynı Gün</div>
+                <div className="text-gray-400">Ödeme</div>
               </div>
             </div>
             <div className="text-center">
@@ -221,7 +221,7 @@ const Home = () => {
                 size="lg"
                 className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold px-12 py-6 text-lg"
               >
-                Ürünlerimizi Keşfedin
+                Zeytinlerinizi Değerlendirin
               </Button>
             </div>
           </div>
