@@ -313,10 +313,10 @@ const Home = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-4xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-amber-400">
-              Premium Lezzeti Keşfedin
+              Zeytinlerinizi Değerlendirin
             </h2>
             <p className="text-xl text-gray-300 mb-8">
-              26-42 kalibre Gemlik baskı zeytinlerimiz ve Olivano patentli natürel sızma zeytin yağımız için hemen sipariş verin.
+              Gemlik baskı zeytinleriniz veya yağlık zeytinleriniz için en iyi fiyat teklifini almak için hemen bize ulaşın. Yerinde tartım ve aynı gün ödeme!
             </p>
             <div className="flex gap-4 justify-center flex-wrap">
               <Button 
@@ -324,7 +324,7 @@ const Home = () => {
                 size="lg"
                 className="bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-700 hover:to-amber-600 text-black font-semibold text-lg px-12"
               >
-                Sipariş Ver
+                Teklif Al
               </Button>
               <Button 
                 onClick={handleCall}
