@@ -72,13 +72,13 @@ export const contactInfo = {
   phone: "0530 860 23 04",
   whatsapp: "0530 860 23 04",
   email: "info@olivano.com",
-  address: "İzmir, Türkiye",
-  workingHours: "Pazartesi - Cumartesi: 09:00 - 18:00"
+  address: "Bursa, Türkiye",
+  workingHours: "Pazartesi - Cumartesi: 08:00 - 19:00"
 };
 
 export const companyInfo = {
   name: "Olivano",
-  tagline: "Ege'nin Lezzeti, Sofranızda Kalite",
-  description: "Olivano, Ege'nin bereketli topraklarından gelen en kaliteli zeytinleri ve zeytin yağını, geleneksel yöntemlerle modern teknoloji birleştirerek sofranıza taşıyor. Patentli özel formülümüz ve titiz seçim sürecimizle, size sadece en iyisini sunuyoruz.",
-  since: "2010"
+  tagline: "Zeytininizi Değerinde Alıyoruz",
+  description: "Gemlik baskı zeytinlerinizi (26-42 kalibre) toplu olarak satın alıyoruz. Yerinde kalite kontrolü, nakit ödeme ve nakliye organizasyonu ile hizmetinizdeyiz. Bursa ve çevre bölgelerde güvenilir zeytin alım merkezi.",
+  since: "2015"
 };
