@@ -38,12 +38,12 @@ const Footer = () => {
           </div>
 
           <div>
-            <h3 className="text-amber-100 font-semibold mb-4">Ürünlerimiz</h3>
+            <h3 className="text-amber-100 font-semibold mb-4">Alım Detayları</h3>
             <ul className="space-y-2 text-gray-400 text-sm">
               <li>Gemlik Baskı Zeytin (26-42 Kalibre)</li>
-              <li>Natürel Sızma Zeytin Yağı</li>
-              <li>Olivano Patentli Formül</li>
-              <li>Premium Kalite</li>
+              <li>Yağlık Zeytin Alımı</li>
+              <li>Yerinde Tartım</li>
+              <li>Aynı Gün Ödeme</li>
             </ul>
           </div>
         </div>
