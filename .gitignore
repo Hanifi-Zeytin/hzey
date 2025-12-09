@@ -78,10 +78,10 @@ agenthub/agents/youtube/db
 
 # Mobile development
 android-sdk/ -e 
-# Environment files
-*.env
-*.env.*
+# Environment files (commented for deployment)
+# *.env
+# *.env.*
 -e 
-# Environment files
-*.env
-*.env.*
+# Environment files (commented for deployment)
+# *.env
+# *.env.*
