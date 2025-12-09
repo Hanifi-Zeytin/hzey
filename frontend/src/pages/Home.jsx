@@ -270,16 +270,6 @@ const Home = () => {
               </CardContent>
             </Card>
           </div>
-
-          <div className="mt-12 text-center">
-            <Button 
-              onClick={handleWhatsApp}
-              size="lg"
-              className="bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 text-white font-semibold text-lg px-8"
-            >
-              WhatsApp ile İletişime Geç
-            </Button>
-          </div>
         </div>
       </section>
 
