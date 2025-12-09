@@ -86,14 +86,6 @@ const Home = () => {
                 Zeytinlerimi Değerlendir
               </Button>
               <Button 
-                onClick={handleWhatsApp}
-                size="lg"
-                variant="outline"
-                className="border-2 border-amber-700 text-amber-400 hover:bg-amber-900/20 px-10 py-6"
-              >
-                WhatsApp
-              </Button>
-              <Button 
                 onClick={handleCall}
                 size="lg"
                 variant="outline"
