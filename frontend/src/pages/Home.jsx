@@ -3,7 +3,7 @@ import { Button } from '../components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
 import { Separator } from '../components/ui/separator';
-import { Award, Leaf, ShieldCheck, Sprout, Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Award, Leaf, ShieldCheck, Sprout, Phone, Mail, MapPin } from 'lucide-react';
 import { purchaseTypes, features, contactInfo, companyInfo } from '../mock';
 import QuoteForm from '../components/QuoteForm';
 import Footer from '../components/Footer';
