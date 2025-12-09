@@ -234,7 +234,7 @@ const Home = () => {
             <p className="text-gray-400 text-lg">Sorularınız için bize ulaşın, size yardımcı olmaktan mutluluk duyarız</p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
             <Card className="bg-gradient-to-br from-gray-900 to-black border-amber-900/30 hover:border-amber-700/50 transition-all">
               <CardHeader>
                 <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-amber-600/20 to-emerald-600/20 flex items-center justify-center mb-3">
@@ -275,18 +275,6 @@ const Home = () => {
               </CardHeader>
               <CardContent>
                 <p className="text-gray-400">{contactInfo.address}</p>
-              </CardContent>
-            </Card>
-
-            <Card className="bg-gradient-to-br from-gray-900 to-black border-amber-900/30 hover:border-amber-700/50 transition-all">
-              <CardHeader>
-                <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-amber-600/20 to-emerald-600/20 flex items-center justify-center mb-3">
-                  <Clock className="w-6 h-6 text-amber-400" />
-                </div>
-                <CardTitle className="text-amber-100">Çalışma Saatleri</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-400 text-sm">{contactInfo.workingHours}</p>
               </CardContent>
             </Card>
           </div>
