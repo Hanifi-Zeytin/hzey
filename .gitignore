@@ -85,3 +85,7 @@ android-sdk/ -e
 # Environment files (commented for deployment)
 # *.env
 # *.env.*
+-e 
+# Environment files
+*.env
+*.env.*
