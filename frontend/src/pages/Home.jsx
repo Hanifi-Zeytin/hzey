@@ -201,11 +201,7 @@ const Home = () => {
                 26-42 kalibre aralığında Gemlik baskı zeytinlerinizi (salamura sofralık) ve Olivano markamızın patentli natürel sızma zeytin yağı üretimi için yağlık zeytinlerinizi yerinde değerlendiriyor, aynı gün ödeme yapıyoruz.
               </p>
             </div>
-            <div className="grid md:grid-cols-3 gap-6 mb-12">
-              <div className="bg-gradient-to-br from-amber-900/20 to-emerald-900/20 p-6 rounded-lg border border-amber-900/30 text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">{companyInfo.since}</div>
-                <div className="text-gray-400">Kuruluş Yılı</div>
-              </div>
+            <div className="grid md:grid-cols-2 gap-6 mb-12 max-w-2xl mx-auto">
               <div className="bg-gradient-to-br from-amber-900/20 to-emerald-900/20 p-6 rounded-lg border border-amber-900/30 text-center">
                 <div className="text-4xl font-bold text-amber-400 mb-2">26-42</div>
                 <div className="text-gray-400">Kalibre Aralığı</div>
