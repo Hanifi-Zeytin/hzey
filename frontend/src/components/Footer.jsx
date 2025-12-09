@@ -50,12 +50,9 @@ const Footer = () => {
 
         <Separator className="bg-amber-900/30 my-8" />
 
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-gray-400 text-sm">
+        <div className="flex flex-col md:flex-row justify-center items-center gap-4 text-gray-400 text-sm">
           <p>
             © {currentYear} {companyInfo.name}. Tüm hakları saklıdır.
-          </p>
-          <p className="text-xs">
-            {companyInfo.since} yılından beri güvenilir toptan zeytin alımı - Bursa
           </p>
         </div>
       </div>
